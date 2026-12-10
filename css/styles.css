@@ -113,3 +113,36 @@
 
 
 
+
+/* ICONES VETORIAIS — PADRAO GLOBAL */
+.icon-svg{
+  display:block;
+  width:20px;
+  height:20px;
+  flex:0 0 auto;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.service-icon{width:20px;height:20px}
+.btn-icon{width:15px;height:15px}
+.social-icon{width:17px;height:17px}
+.social-whatsapp{fill:currentColor;stroke:none}
+.social-whatsapp path{fill:currentColor;stroke:none}
+.social-instagram .instagram-dot{fill:currentColor;stroke:none}
+.check-icon{width:15px;height:15px}
+.menu .icon-svg{width:23px;height:23px}
+.footlinks a{display:inline-flex;align-items:center;gap:7px}
+.footlinks .icon-svg{width:16px;height:16px}
+.webcta{display:inline-flex;align-items:center;gap:4px}
+.mockup-arrow{width:9px;height:9px;stroke-width:2}
+@media(max-width:700px){
+  .service-icon{width:19px;height:19px}
+  .footlinks .icon-svg{width:16px;height:16px}
+}
+
+.checks div{display:flex;align-items:center;gap:9px}
+.checks .check-icon{color:#73a6ff}
+
